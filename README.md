@@ -70,3 +70,7 @@ Early. Tested end to end on a small sample project: a first run from nothing, th
 - `references/lenses.md` — what each inspection lens looks for
 - `references/delegation.md` — briefs for subagents and rules for running them in parallel
 - `LEARNED.md` — created locally on first use and ignored by git, because it fills up with notes about your own projects
+
+## License
+
+[MIT](LICENSE)
